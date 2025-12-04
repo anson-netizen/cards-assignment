@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="src/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Module 2 Assignment</title>
+  </head>
+  <body>
+    <div class="card-listing-page-container">
+      <h1>Card Listing Page</h1>
+
+      <picture class="card-listing-page-banner">
+        <source media="(max-width: 700px)" srcset="banner-700.jpg">
+        <img src="public/banner.jpeg" alt="Sales Banner"/>
+      </picture>
+      
+      <div class="card-display-container">
+        <div class="card-display-sort-btn">
+          <label for="sort-card-order">Sort By:</label>
+          <select name="order" id="sort-card-order">
+            <option value="ascending">Collector Number - Ascending</option>
+            <option value="descending">Collector Number - Descending</option>
+          </select>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="cards-display-content" id="cards-display-content-container">
+
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+    <div id="badge"></div>
+  </body>
+</html>
