@@ -9,7 +9,6 @@
   /* Modified styles */
   
   color: #000000;
-  /* background-color: #242424; */
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -26,7 +25,8 @@ html {
 body {
   margin: 0;
   box-sizing: border-box;
-}
+} 
+
 .card-listing-page-container h1,
 .card-listing-page-container h2,
 .card-listing-page-container h3,
